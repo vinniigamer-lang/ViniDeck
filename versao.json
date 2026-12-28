@@ -1,6 +1,6 @@
 {
-  "versao": "8.0",
-  "estavel": true,
+  "versao": "8.1",
+  "estavel": false,
   "lancadas": [
     "6.2",
     "6.8",
@@ -12,16 +12,17 @@
     "7.4",
     "7.5",
     "7.6",
-    "8.0"
+    "8.0",
+    "8.1"
   ],
   "data": "2026-12-28",
   "novidades": [
-    "Saímos da Alpha: esta é a primeira versão Beta, marcada como estável",
-    "O ViniDeck agora vem como programa pronto para instalar",
-    "Quem tem versão anterior precisa baixar e instalar uma vez pela página"
+    "Versão instável: ainda em teste, pode ter falhas",
+    "Para instalar, é só abrir o ViniDeck (o programa): ele se instala sozinho",
+    "Saiu o resumo do mês, para deixar o app mais simples"
   ],
-  "sha256": "3effbd19e6d34f8d20d5d31b02b2dce818b0edad4be3743eae2e55fb42b0e05f",
-  "arquivo": "versoes/ViniDeck-8.0.zip",
+  "sha256": "ae67383137d9da9fe06baed3d5bf09d10536dc59e0f1eeac9e0127e2837c10be",
+  "arquivo": "versoes/ViniDeck-8.1.zip",
   "estaveis": [
     "8.0"
   ],

@@ -1,7 +1,7 @@
 <p align="center"><img src="vinideck.png" width="160" alt="Logo do ViniDeck"></p>
 <h1 align="center">ViniDeck</h1>
 <p align="center">Uma tela inicial em estilo console para o Windows.<br>Desenvolvido por <b>Zero_Habilidade(Vini)</b></p>
-<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.0 Beta</b></a></p>
+<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.1 Beta (instável)</b></a></p>
 
 > **Beta.** O próprio ViniDeck avisa quando sair versão nova e diz se ela é estável.
 
@@ -13,7 +13,7 @@
 - Mostra o que está aberto, com as janelas ao vivo.
 - Tem quatro temas: Original (inspirado no PS5), Onda (inspirado no PS3), Vitrine (inspirado no Switch) e Blocos (inspirado no Xbox).
 - Ao abrir um jogo, mostra uma animação com as cores da capa (foguete ou chuva de código) até ele aparecer na tela.
-- Conta as horas jogadas e monta um resumo do mês.
+- Conta as horas jogadas em cada jogo.
 - Abre junto com o PC, com uma tela de carregamento própria, e deixa o Windows inteiro por trás.
 
 ## Como instalar
@@ -21,7 +21,7 @@
 Precisa do Windows 10 (versão 1903 ou mais nova) ou Windows 11, de 64 bits.
 
 1. Baixe o `ViniDeck.zip` e extraia a pasta inteira.
-2. Dê dois cliques em `Instalar ViniDeck.bat`.
+2. Dê dois cliques em `ViniDeck` (o programa). Ele se instala sozinho.
 3. O Windows pode avisar que o arquivo veio da internet, porque o programa não tem assinatura paga. Clique em **Mais informações** e em **Executar assim mesmo**.
 4. No final ele pede uma confirmação de administrador, para abrir mais rápido e junto com o Windows. Clicar em Não também funciona.
 
@@ -40,7 +40,7 @@ Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**
 - Usa a internet só para buscar imagens pelo nome do jogo e para ver se saiu versão nova.
 - No dia a dia roda sem poder de administrador.
 
-SHA-256 do `ViniDeck.zip`: `3effbd19e6d34f8d20d5d31b02b2dce818b0edad4be3743eae2e55fb42b0e05f`
+SHA-256 do `ViniDeck.zip`: `ae67383137d9da9fe06baed3d5bf09d10536dc59e0f1eeac9e0127e2837c10be`
 
 ## Como remover
 
