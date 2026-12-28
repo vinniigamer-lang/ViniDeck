@@ -1,5 +1,5 @@
 {
-  "versao": "8.1",
+  "versao": "8.2",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -13,16 +13,17 @@
     "7.5",
     "7.6",
     "8.0",
-    "8.1"
+    "8.1",
+    "8.2"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Para instalar, é só abrir o ViniDeck (o programa): ele se instala sozinho",
-    "Saiu o resumo do mês, para deixar o app mais simples"
+    "Agora tem inglês e espanhol: Configurações, Aparência, Idioma",
+    "O português continua sendo o padrão"
   ],
-  "sha256": "ae67383137d9da9fe06baed3d5bf09d10536dc59e0f1eeac9e0127e2837c10be",
-  "arquivo": "versoes/ViniDeck-8.1.zip",
+  "sha256": "909bc57daec08babbdcb38b8ee296b8483429f60f2944b3bfaaf1d599c366622",
+  "arquivo": "versoes/ViniDeck-8.2.zip",
   "estaveis": [
     "8.0"
   ],
