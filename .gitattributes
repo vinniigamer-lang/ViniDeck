@@ -1,0 +1,4 @@
+*.bat -text
+*.txt -text
+*.zip binary
+*.png binary

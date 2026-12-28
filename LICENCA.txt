@@ -1,0 +1,23 @@
+ViniDeck — Todos os direitos reservados
+Copyright (c) 2026 Zero_Habilidade(Vini)
+
+Este programa e o seu código-fonte são de autoria de Zero_Habilidade(Vini).
+
+VOCÊ PODE, de graça:
+- baixar, instalar e usar o programa;
+- compartilhar o programa original, sem alterações, com outras pessoas.
+
+VOCÊ NÃO PODE, sem autorização por escrito do autor:
+- modificar, adaptar ou criar outro programa a partir deste;
+- redistribuir sob outro nome, nem remover ou alterar os créditos,
+  o nome "ViniDeck" e as marcas do autor;
+- vender, alugar ou cobrar pelo programa ou por partes dele;
+- usar o código, no todo ou em parte, em outro projeto.
+
+As fontes incluídas no programa têm licença própria (SIL OFL 1.1),
+descrita em LICENCAS.txt, e não são cobertas por esta licença.
+
+O programa é fornecido "como está", sem nenhuma garantia. O autor não
+se responsabiliza por eventuais danos decorrentes do uso.
+
+Contato: Discord viniciusvr. (o nome termina com ponto)
