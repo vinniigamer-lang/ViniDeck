@@ -1,5 +1,5 @@
 {
-  "versao": "8.3",
+  "versao": "8.4",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -15,19 +15,19 @@
     "8.0",
     "8.1",
     "8.2",
-    "8.3"
+    "8.3",
+    "8.4"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "10 temas novos (total de 14), inspirados em consoles e clássicos",
-    "Tela de temas nova, em carrossel",
-    "Tema Onda ganhou brilhos e a troca de idioma ganhou animação",
-    "Fechar uma janela agora faz um som só",
-    "O download público agora traz só o programa"
+    "Conserto da atualização que não terminava",
+    "10 temas novos (total de 14) e tela de temas em carrossel",
+    "Tema Onda com brilhos e animação na troca de idioma",
+    "Fechar uma janela faz um som só"
   ],
-  "sha256": "5a0357d14296bd74fad3813f7aff3e43fc1a65e922b5e49a8fa1f97d6ed66cd8",
-  "arquivo": "versoes/ViniDeck-8.3.zip",
+  "sha256": "374630cf6aad2e1baf10122127f5cea09eca0b2c52f34beb41f85743ae0039c7",
+  "arquivo": "versoes/ViniDeck-8.4.zip",
   "estaveis": [
     "8.0"
   ],
