@@ -1,6 +1,6 @@
 {
   "versao": "8.14",
-  "estavel": false,
+  "estavel": true,
   "lancadas": [
     "6.2",
     "6.8",
@@ -30,23 +30,23 @@
   ],
   "data": "2026-12-28",
   "novidades": [
-    "Versão instável: ainda em teste, pode ter falhas",
     "Abertura refeita: mais calma, com uma cena de cada vez e nada passando por cima de nada",
     "A tela inicial de verdade nasce da capa do meio e cresce até encher a tela",
     "Ela continua direto do ícone de carregamento, sem piscar"
   ],
-  "sha256": "babdbc9a61980878e92b41f48f02fe06f0dbd2748e3ababc3ec936ad23db547d",
+  "sha256": "191e5381075f2af33299694f0e069c83faa4a5077865c79e11c5f79d7c57e013",
   "arquivo": "versoes/ViniDeck-8.14.zip",
   "estaveis": [
     "8.0",
     "8.10",
     "8.11",
     "8.12",
-    "8.13"
+    "8.13",
+    "8.14"
   ],
   "ultimaEstavel": {
-    "versao": "8.13",
-    "arquivo": "versoes/ViniDeck-8.13.zip",
-    "sha256": "904d39503d9e721114719adc54ac4665546ad24ae2b5b4c37de72cf91bd6c8d2"
+    "versao": "8.14",
+    "arquivo": "versoes/ViniDeck-8.14.zip",
+    "sha256": "191e5381075f2af33299694f0e069c83faa4a5077865c79e11c5f79d7c57e013"
   }
 }
