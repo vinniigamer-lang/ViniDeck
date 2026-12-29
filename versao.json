@@ -1,5 +1,5 @@
 {
-  "versao": "8.9",
+  "versao": "8.10",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -21,15 +21,17 @@
     "8.6",
     "8.7",
     "8.8",
-    "8.9"
+    "8.9",
+    "8.10"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Correção: o fundo do Memory Card tinha virado o do tema portátil"
+    "Memory Card: sai a letra de pixel que veio do tema antigo",
+    "Fundo bem mais escuro"
   ],
-  "sha256": "f38803a190fc402e2c5f3e87e682e45f8644a6b860132df3076eb77da9ab56df",
-  "arquivo": "versoes/ViniDeck-8.9.zip",
+  "sha256": "f5e8dba373c2009f6b6a2310d8b99f8802e15fe290f392b6015967589a889c8a",
+  "arquivo": "versoes/ViniDeck-8.10.zip",
   "estaveis": [
     "8.0"
   ],
