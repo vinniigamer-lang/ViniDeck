@@ -1,5 +1,5 @@
 {
-  "versao": "8.8",
+  "versao": "8.9",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -20,17 +20,16 @@
     "8.5",
     "8.6",
     "8.7",
-    "8.8"
+    "8.8",
+    "8.9"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Memory Card: menos colunas, espalhadas soltas e mais lentas; fundo mais escuro",
-    "Capa do jogo aparece mais; letra nova no lugar da retrô",
-    "Luzinhas com mais movimentos, surgindo em lugares sorteados e menos vezes"
+    "Correção: o fundo do Memory Card tinha virado o do tema portátil"
   ],
-  "sha256": "8bb432e9e6746ec29163e8434fb906e35b82469eed6d235f98520de61c0f339e",
-  "arquivo": "versoes/ViniDeck-8.8.zip",
+  "sha256": "f38803a190fc402e2c5f3e87e682e45f8644a6b860132df3076eb77da9ab56df",
+  "arquivo": "versoes/ViniDeck-8.9.zip",
   "estaveis": [
     "8.0"
   ],
