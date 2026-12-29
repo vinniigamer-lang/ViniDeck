@@ -1,5 +1,5 @@
 {
-  "versao": "8.7",
+  "versao": "8.8",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -19,16 +19,18 @@
     "8.4",
     "8.5",
     "8.6",
-    "8.7"
+    "8.7",
+    "8.8"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Memory Card: capa do jogo bem clarinha no fundo, atrás das colunas",
-    "Luzinhas como no PS2: anel de 7 pontos que passa entre as colunas"
+    "Memory Card: menos colunas, espalhadas soltas e mais lentas; fundo mais escuro",
+    "Capa do jogo aparece mais; letra nova no lugar da retrô",
+    "Luzinhas com mais movimentos, surgindo em lugares sorteados e menos vezes"
   ],
-  "sha256": "9727f1ab4b481b11601c0a5b652cede57321b4b95b469b8d7e73983eb20d1606",
-  "arquivo": "versoes/ViniDeck-8.7.zip",
+  "sha256": "8bb432e9e6746ec29163e8434fb906e35b82469eed6d235f98520de61c0f339e",
+  "arquivo": "versoes/ViniDeck-8.8.zip",
   "estaveis": [
     "8.0"
   ],
