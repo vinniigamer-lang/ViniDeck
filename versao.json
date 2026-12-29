@@ -1,5 +1,5 @@
 {
-  "versao": "8.4",
+  "versao": "8.5",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -16,18 +16,18 @@
     "8.1",
     "8.2",
     "8.3",
-    "8.4"
+    "8.4",
+    "8.5"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Conserto da atualização que não terminava",
-    "10 temas novos (total de 14) e tela de temas em carrossel",
-    "Tema Onda com brilhos e animação na troca de idioma",
-    "Fechar uma janela faz um som só"
+    "Memory Card (estilo PS2) agora com cubos de vidro girando e flutuando",
+    "Saem os outros temas novos: ficam os 4 clássicos e o Memory Card",
+    "Abrir o ViniDeck baixado também contorna o erro de acesso negado"
   ],
-  "sha256": "374630cf6aad2e1baf10122127f5cea09eca0b2c52f34beb41f85743ae0039c7",
-  "arquivo": "versoes/ViniDeck-8.4.zip",
+  "sha256": "9dae5c55c9c927353bd493f036f57579535d3934c3e721412d1b8b867ba8bc3c",
+  "arquivo": "versoes/ViniDeck-8.5.zip",
   "estaveis": [
     "8.0"
   ],
