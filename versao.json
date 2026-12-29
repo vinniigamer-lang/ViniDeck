@@ -1,5 +1,5 @@
 {
-  "versao": "8.5",
+  "versao": "8.6",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -17,17 +17,18 @@
     "8.2",
     "8.3",
     "8.4",
-    "8.5"
+    "8.5",
+    "8.6"
   ],
   "data": "2026-12-28",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Memory Card (estilo PS2) agora com cubos de vidro girando e flutuando",
-    "Saem os outros temas novos: ficam os 4 clássicos e o Memory Card",
-    "Abrir o ViniDeck baixado também contorna o erro de acesso negado"
+    "Memory Card: malha de colunas subindo e descendo, como na entrada do PS2",
+    "Luzinhas girando em círculo atravessam a tela de vez em quando",
+    "Letra lisa e fina no lugar da letra com ar retrô"
   ],
-  "sha256": "9dae5c55c9c927353bd493f036f57579535d3934c3e721412d1b8b867ba8bc3c",
-  "arquivo": "versoes/ViniDeck-8.5.zip",
+  "sha256": "4bb5c2a941abfae0cca19a5b7f70a0732d0fb99489c94e7aa3d2fd625a528640",
+  "arquivo": "versoes/ViniDeck-8.6.zip",
   "estaveis": [
     "8.0"
   ],
