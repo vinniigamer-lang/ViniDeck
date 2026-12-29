@@ -1,6 +1,6 @@
 {
-  "versao": "8.13",
-  "estavel": true,
+  "versao": "8.14",
+  "estavel": false,
   "lancadas": [
     "6.2",
     "6.8",
@@ -25,14 +25,18 @@
     "8.10",
     "8.11",
     "8.12",
-    "8.13"
+    "8.13",
+    "8.14"
   ],
   "data": "2026-12-28",
   "novidades": [
-    "A abertura toca ao ligar e reiniciar o PC, mesmo com as animações do Windows desligadas"
+    "Versão instável: ainda em teste, pode ter falhas",
+    "Abertura refeita: mais calma, com uma cena de cada vez e nada passando por cima de nada",
+    "A tela inicial de verdade nasce da capa do meio e cresce até encher a tela",
+    "Ela continua direto do ícone de carregamento, sem piscar"
   ],
-  "sha256": "904d39503d9e721114719adc54ac4665546ad24ae2b5b4c37de72cf91bd6c8d2",
-  "arquivo": "versoes/ViniDeck-8.13.zip",
+  "sha256": "babdbc9a61980878e92b41f48f02fe06f0dbd2748e3ababc3ec936ad23db547d",
+  "arquivo": "versoes/ViniDeck-8.14.zip",
   "estaveis": [
     "8.0",
     "8.10",
