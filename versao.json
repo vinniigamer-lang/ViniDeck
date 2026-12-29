@@ -1,5 +1,5 @@
 {
-  "versao": "8.10",
+  "versao": "8.11",
   "estavel": true,
   "lancadas": [
     "6.2",
@@ -22,25 +22,27 @@
     "8.7",
     "8.8",
     "8.9",
-    "8.10"
+    "8.10",
+    "8.11"
   ],
   "data": "2026-12-28",
   "novidades": [
+    "Todos os temas com letra lisa, sem fonte de jogo antigo",
     "Tema Memory Card: colunas, luzinhas como no PS2 e a arte do jogo ao fundo",
     "Ajustes de tema em carrossel, mais organizados",
     "Animação ao trocar o idioma e sem o som repetido ao fechar janelas",
-    "Atualização mais resistente quando o arquivo antigo está travado",
-    "Download menor: só o programa, sem o instalador separado"
+    "Atualização mais resistente e download só com o programa"
   ],
-  "sha256": "106cc43e433a9d2974d7753cdc234cc5274e1f23eb83e931c7b9f92e703d7792",
-  "arquivo": "versoes/ViniDeck-8.10.zip",
+  "sha256": "dd6a5ff445a184509cf1b876ef18b8b8d8f3a43783b1a760539297ca4fa32359",
+  "arquivo": "versoes/ViniDeck-8.11.zip",
   "estaveis": [
     "8.0",
-    "8.10"
+    "8.10",
+    "8.11"
   ],
   "ultimaEstavel": {
-    "versao": "8.10",
-    "arquivo": "versoes/ViniDeck-8.10.zip",
-    "sha256": "106cc43e433a9d2974d7753cdc234cc5274e1f23eb83e931c7b9f92e703d7792"
+    "versao": "8.11",
+    "arquivo": "versoes/ViniDeck-8.11.zip",
+    "sha256": "dd6a5ff445a184509cf1b876ef18b8b8d8f3a43783b1a760539297ca4fa32359"
   }
 }
