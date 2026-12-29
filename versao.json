@@ -1,5 +1,5 @@
 {
-  "versao": "8.12",
+  "versao": "8.13",
   "estavel": true,
   "lancadas": [
     "6.2",
@@ -24,24 +24,25 @@
     "8.9",
     "8.10",
     "8.11",
-    "8.12"
+    "8.12",
+    "8.13"
   ],
   "data": "2026-12-28",
   "novidades": [
-    "Abertura nova: o controle pluga na logo e a tela inicial liga na capa do meio",
-    "Nome novo em desenho, com o V de controle e o D de mouse"
+    "A abertura toca ao ligar e reiniciar o PC, mesmo com as animações do Windows desligadas"
   ],
-  "sha256": "d811abeb8ce42971ea0f773b2c07c4819a58579b432ea668a93af73b7dd5da75",
-  "arquivo": "versoes/ViniDeck-8.12.zip",
+  "sha256": "904d39503d9e721114719adc54ac4665546ad24ae2b5b4c37de72cf91bd6c8d2",
+  "arquivo": "versoes/ViniDeck-8.13.zip",
   "estaveis": [
     "8.0",
     "8.10",
     "8.11",
-    "8.12"
+    "8.12",
+    "8.13"
   ],
   "ultimaEstavel": {
-    "versao": "8.12",
-    "arquivo": "versoes/ViniDeck-8.12.zip",
-    "sha256": "d811abeb8ce42971ea0f773b2c07c4819a58579b432ea668a93af73b7dd5da75"
+    "versao": "8.13",
+    "arquivo": "versoes/ViniDeck-8.13.zip",
+    "sha256": "904d39503d9e721114719adc54ac4665546ad24ae2b5b4c37de72cf91bd6c8d2"
   }
 }
