@@ -1,7 +1,7 @@
 <p align="center"><img src="vinideck.png" width="160" alt="Logo do ViniDeck"></p>
 <h1 align="center">ViniDeck</h1>
 <p align="center">Uma tela inicial em estilo console para o Windows.<br>Desenvolvido por <b>Zero_Habilidade(Vini)</b></p>
-<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.11 Beta</b></a></p>
+<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.12 Beta</b></a></p>
 
 > **Beta.** O próprio ViniDeck avisa quando sair versão nova e diz se ela é estável.
 
@@ -40,7 +40,7 @@ Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**
 - Usa a internet só para buscar imagens pelo nome do jogo e para ver se saiu versão nova.
 - No dia a dia roda sem poder de administrador.
 
-SHA-256 do `ViniDeck.zip`: `b0f5fa63c7a083ccead94134c3eb9403ba6e967c50962ccc8fae4e0afb9bab35`
+SHA-256 do `ViniDeck.zip`: `6088c712a3f253df7edb0f159b7ed3fab4e8eded9289e758ec069e1db2ffbe08`
 
 ## Como remover
 
