@@ -1,5 +1,5 @@
 {
-  "versao": "8.16",
+  "versao": "8.17",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -28,18 +28,19 @@
     "8.13",
     "8.14",
     "8.15",
-    "8.16"
+    "8.16",
+    "8.17"
   ],
   "data": "2026-12-29",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Abertura turbo: ao ligar o PC, o ViniDeck passa na frente da busca do Windows, que volta 15 segundos depois. Só liga se você aceitar",
-    "Programa limpo por dentro para não ser confundido com vírus: nada compactado escondido e nenhum comando oculto",
-    "Atualizar pelo botão agora troca o programa direto, sem script por trás",
-    "Download 20% menor"
+    "Por que não abriu? Se o jogo fecha sozinho, o ViniDeck diz o que falta (Visual C++, DirectX, .NET, driver) e leva ao site oficial",
+    "No menu de cada jogo: Não abre? Descobrir por quê",
+    "O tutorial virou dicas: balões curtos que apontam para o lugar certo, na hora em que servem",
+    "Para ver as dicas de novo: Configurações > Sobre"
   ],
-  "sha256": "6daf781e8a5a2c1f7ed7134960006d50dd2bea70b622fc5def8a5d27d446fafe",
-  "arquivo": "versoes/ViniDeck-8.16.zip",
+  "sha256": "2641cc6bc55e2309dca062cbefb7bba3270e6f8d7862c9dc2f7ee12ab727c669",
+  "arquivo": "versoes/ViniDeck-8.17.zip",
   "estaveis": [
     "8.0",
     "8.10",

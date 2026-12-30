@@ -1,7 +1,7 @@
 <p align="center"><img src="vinideck.png" width="160" alt="Logo do ViniDeck"></p>
 <h1 align="center">ViniDeck</h1>
 <p align="center">Uma tela inicial em estilo console para o Windows.<br>Desenvolvido por <b>Zero_Habilidade(Vini)</b></p>
-<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.16 Beta (instável)</b></a></p>
+<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.17 Beta (instável)</b></a></p>
 
 > **Beta.** O próprio ViniDeck avisa quando sair versão nova e diz se ela é estável.
 
@@ -14,6 +14,7 @@
 - Tem cinco temas: Original (inspirado no PS5), Onda (inspirado no PS3), Vitrine (inspirado no Switch), Blocos (inspirado no Xbox) e Memory Card (inspirado no PS2).
 - Ao abrir um jogo, mostra uma animação com as cores da capa (foguete ou chuva de código) até ele aparecer na tela.
 - Conta as horas jogadas em cada jogo.
+- Quando um jogo não abre, tenta explicar por quê: confere se falta Visual C++, DirectX ou .NET, lê a falha que o Windows anotou neste PC e aponta para o site oficial. Não instala nada sozinho.
 - Abre junto com o PC, com uma tela de carregamento própria, e deixa o Windows inteiro por trás.
 
 ## Como instalar
@@ -40,7 +41,7 @@ Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**
 - Usa a internet só para buscar imagens pelo nome do jogo e para ver se saiu versão nova.
 - No dia a dia roda sem poder de administrador.
 
-SHA-256 do `ViniDeck.zip`: `8f4d07010dabba7ff2a83e276055ead80c54ca77950d73010fbf52e3f5b292a0`
+SHA-256 do `ViniDeck.zip`: `35f790c542195aa5d87694aad2fb0f460d3ce8bcacf1f4474a2df2ce93cbcbcb`
 
 ## Como remover
 
