@@ -1,5 +1,5 @@
 {
-  "versao": "8.19",
+  "versao": "8.20",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -31,16 +31,20 @@
     "8.16",
     "8.17",
     "8.18",
-    "8.19"
+    "8.19",
+    "8.20"
   ],
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Programar para desligar: no botão de energia, escolha daqui a quanto tempo ou o horário. Bom para deixar um jogo baixando",
-    "Avisa um minuto antes, até por cima do jogo, e dá para cancelar no mouse ou segurando Select no controle"
+    "Bem mais leve durante o jogo: uma animação da tela de carregamento continuava rodando escondida atrás dele",
+    "Biblioteca grande não engasga mais, e na volta do jogo as capas já aparecem prontas",
+    "Suas horas ficam salvas a cada 10 minutos, e o PC dormindo não conta mais como tempo jogado",
+    "Pesquisa por siglas: gta, rdr2 e tlou acham o jogo. As palavras podem vir em qualquer ordem",
+    "Mais de 20 correções: inglês e espanhol, cópia de segurança, cliques sem querer e aviso de desligar"
   ],
-  "sha256": "4ee5893c6b708c8b4c0f107c48555afe47c8c04a1726e9f8768e12a41818ff0b",
-  "arquivo": "versoes/ViniDeck-8.19.zip",
+  "sha256": "04cbc3ae0c31aa3710860f44df2d1564e7f16e1e3ebb6ae7c02d97ea57509b89",
+  "arquivo": "versoes/ViniDeck-8.20.zip",
   "estaveis": [
     "8.0",
     "8.10",
