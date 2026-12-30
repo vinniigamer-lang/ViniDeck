@@ -1,5 +1,5 @@
 {
-  "versao": "8.15",
+  "versao": "8.16",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -27,16 +27,19 @@
     "8.12",
     "8.13",
     "8.14",
-    "8.15"
+    "8.15",
+    "8.16"
   ],
   "data": "2026-12-29",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Instalação mais limpa: não apaga mais a marca de arquivo da internet, que assustava antivírus",
-    "O instalador não mexe mais na busca do Windows. Quem quiser liga em Configurações > Sistema"
+    "Abertura turbo: ao ligar o PC, o ViniDeck passa na frente da busca do Windows, que volta 15 segundos depois. Só liga se você aceitar",
+    "Programa limpo por dentro para não ser confundido com vírus: nada compactado escondido e nenhum comando oculto",
+    "Atualizar pelo botão agora troca o programa direto, sem script por trás",
+    "Download 20% menor"
   ],
-  "sha256": "04aab0c9758770cc054fe7114eef98e4e557e3fac6fdb599b888bf473b62382c",
-  "arquivo": "versoes/ViniDeck-8.15.zip",
+  "sha256": "6daf781e8a5a2c1f7ed7134960006d50dd2bea70b622fc5def8a5d27d446fafe",
+  "arquivo": "versoes/ViniDeck-8.16.zip",
   "estaveis": [
     "8.0",
     "8.10",
