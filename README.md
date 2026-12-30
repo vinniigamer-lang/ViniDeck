@@ -1,7 +1,7 @@
 <p align="center"><img src="vinideck.png" width="160" alt="Logo do ViniDeck"></p>
 <h1 align="center">ViniDeck</h1>
 <p align="center">Uma tela inicial em estilo console para o Windows.<br>Desenvolvido por <b>Zero_Habilidade(Vini)</b></p>
-<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.18 Beta (instável)</b></a></p>
+<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.19 Beta (instável)</b></a></p>
 
 > **Beta.** O próprio ViniDeck avisa quando sair versão nova e diz se ela é estável.
 
@@ -15,6 +15,7 @@
 - Ao abrir um jogo, mostra uma animação com as cores da capa (foguete ou chuva de código) até ele aparecer na tela.
 - Conta as horas jogadas em cada jogo.
 - **Central:** volume, saída de som, microfone, Wi-Fi, Bluetooth, resolução, Hz, HDR, brilho e bateria do controle num painel só, com mouse, teclado ou controle.
+- Desliga o PC na hora marcada ou depois de um tempo, bom para deixar baixando. Avisa um minuto antes e dá para cancelar.
 - Quando um jogo não abre, tenta explicar por quê: confere se falta Visual C++, DirectX ou .NET, lê a falha que o Windows anotou neste PC e aponta para o site oficial. Não instala nada sozinho.
 - Abre junto com o PC, com uma tela de carregamento própria, e deixa o Windows inteiro por trás.
 
@@ -42,7 +43,7 @@ Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**
 - Usa a internet só para buscar imagens pelo nome do jogo e para ver se saiu versão nova.
 - No dia a dia roda sem poder de administrador.
 
-SHA-256 do `ViniDeck.zip`: `022c3114dea0a1e4eae0cde29e148d0ad17a245ce0fda9199a8d3553a21b152f`
+SHA-256 do `ViniDeck.zip`: `09d752d9ececf46223f6249035c98a5a89aa27bc78c6ae28a9ef9945c86c55fc`
 
 ## Como remover
 

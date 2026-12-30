@@ -1,5 +1,5 @@
 {
-  "versao": "8.18",
+  "versao": "8.19",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -30,17 +30,17 @@
     "8.15",
     "8.16",
     "8.17",
-    "8.18"
+    "8.18",
+    "8.19"
   ],
   "data": "2026-12-29",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Central: volume, saída de som, microfone, Wi-Fi, Bluetooth, resolução, Hz, HDR, brilho e bateria do controle num painel só",
-    "Funciona igual com controle, teclado e mouse, e entra no lugar dos botões de rede, volume e fone",
-    "Trocou a resolução e a tela ficou ruim? Sem resposta em 12 segundos, ela volta sozinha"
+    "Programar para desligar: no botão de energia, escolha daqui a quanto tempo ou o horário. Bom para deixar um jogo baixando",
+    "Avisa um minuto antes, até por cima do jogo, e dá para cancelar no mouse ou segurando Select no controle"
   ],
-  "sha256": "7726740cb6c9182d7da7d6334e1a1b858c292d03abcc0e28a1b65140197af1c0",
-  "arquivo": "versoes/ViniDeck-8.18.zip",
+  "sha256": "4ee5893c6b708c8b4c0f107c48555afe47c8c04a1726e9f8768e12a41818ff0b",
+  "arquivo": "versoes/ViniDeck-8.19.zip",
   "estaveis": [
     "8.0",
     "8.10",
