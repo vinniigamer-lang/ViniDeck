@@ -1,7 +1,7 @@
 <p align="center"><img src="vinideck.png" width="160" alt="Logo do ViniDeck"></p>
 <h1 align="center">ViniDeck</h1>
 <p align="center">Uma tela inicial em estilo console para o Windows.<br>Desenvolvido por <b>Zero_Habilidade(Vini)</b></p>
-<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.14 Beta</b></a></p>
+<p align="center"><a href="https://github.com/vinniigamer-lang/ViniDeck/raw/main/ViniDeck.zip"><b>Baixar o ViniDeck 8.15 Beta (instável)</b></a></p>
 
 > **Beta.** O próprio ViniDeck avisa quando sair versão nova e diz se ela é estável.
 
@@ -11,7 +11,7 @@
 - Funciona com mouse, teclado e controle Xbox, inclusive com teclado na tela.
 - Abre um painel por cima do jogo para voltar ao início, trocar o som ou fechar o jogo. Em jogos que minimizam, use o modo de vídeo **Sem bordas**.
 - Mostra o que está aberto, com as janelas ao vivo.
-- Tem quatro temas: Original (inspirado no PS5), Onda (inspirado no PS3), Vitrine (inspirado no Switch) e Blocos (inspirado no Xbox).
+- Tem cinco temas: Original (inspirado no PS5), Onda (inspirado no PS3), Vitrine (inspirado no Switch), Blocos (inspirado no Xbox) e Memory Card (inspirado no PS2).
 - Ao abrir um jogo, mostra uma animação com as cores da capa (foguete ou chuva de código) até ele aparecer na tela.
 - Conta as horas jogadas em cada jogo.
 - Abre junto com o PC, com uma tela de carregamento própria, e deixa o Windows inteiro por trás.
@@ -28,8 +28,8 @@ Precisa do Windows 10 (versão 1903 ou mais nova) ou Windows 11, de 64 bits.
 ### O que muda no seu Windows
 
 - O ViniDeck passa a abrir quando você entra no Windows. Dá para desligar nas configurações.
-- Se você der a confirmação de administrador, a **busca de arquivos do Windows** passa a começar 3 minutos depois que você entra, para não disputar o disco com a abertura. Ela continua funcionando igual.
-- Para voltar ao normal: Configurações > Sistema > **Abrir antes da busca do Windows**. Desinstalar também desfaz.
+- Fora isso, ele não mexe em serviço nem em configuração do Windows.
+- Existe uma opção, desligada, em Configurações > Sistema > **Abrir antes da busca do Windows**. Ela adia a busca de arquivos em 3 minutos ao ligar o PC, pede administrador e dá para voltar atrás. Desinstalar também desfaz.
 
 Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**. O ViniDeck baixa, confere o arquivo, instala e abre de novo (a partir da versão 8.0; quem tem uma versão anterior baixa e instala de novo uma vez). Também dá para repetir os passos da instalação. Capas, horas e ajustes continuam.
 
@@ -40,7 +40,7 @@ Para atualizar: Configurações > Sobre > **Versão nova** > **Atualizar agora**
 - Usa a internet só para buscar imagens pelo nome do jogo e para ver se saiu versão nova.
 - No dia a dia roda sem poder de administrador.
 
-SHA-256 do `ViniDeck.zip`: `87a9432a7bc46535bca0c5b214191c45794528c35d164d51ba221258d1c860f5`
+SHA-256 do `ViniDeck.zip`: `9e6e13160baac2acb881375d87263d0f75a1d46a1a266feaed20208be9b8ca4a`
 
 ## Como remover
 

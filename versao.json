@@ -1,6 +1,6 @@
 {
-  "versao": "8.14",
-  "estavel": true,
+  "versao": "8.15",
+  "estavel": false,
   "lancadas": [
     "6.2",
     "6.8",
@@ -26,16 +26,17 @@
     "8.11",
     "8.12",
     "8.13",
-    "8.14"
+    "8.14",
+    "8.15"
   ],
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "novidades": [
-    "Abertura refeita: mais calma, com uma cena de cada vez e nada passando por cima de nada",
-    "A tela inicial de verdade nasce da capa do meio e cresce até encher a tela",
-    "Ela continua direto do ícone de carregamento, sem piscar"
+    "Versão instável: ainda em teste, pode ter falhas",
+    "Instalação mais limpa: não apaga mais a marca de arquivo da internet, que assustava antivírus",
+    "O instalador não mexe mais na busca do Windows. Quem quiser liga em Configurações > Sistema"
   ],
-  "sha256": "191e5381075f2af33299694f0e069c83faa4a5077865c79e11c5f79d7c57e013",
-  "arquivo": "versoes/ViniDeck-8.14.zip",
+  "sha256": "04aab0c9758770cc054fe7114eef98e4e557e3fac6fdb599b888bf473b62382c",
+  "arquivo": "versoes/ViniDeck-8.15.zip",
   "estaveis": [
     "8.0",
     "8.10",
