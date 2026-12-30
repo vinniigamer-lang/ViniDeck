@@ -1,5 +1,5 @@
 {
-  "versao": "8.17",
+  "versao": "8.18",
   "estavel": false,
   "lancadas": [
     "6.2",
@@ -29,18 +29,18 @@
     "8.14",
     "8.15",
     "8.16",
-    "8.17"
+    "8.17",
+    "8.18"
   ],
   "data": "2026-12-29",
   "novidades": [
     "Versão instável: ainda em teste, pode ter falhas",
-    "Por que não abriu? Se o jogo fecha sozinho, o ViniDeck diz o que falta (Visual C++, DirectX, .NET, driver) e leva ao site oficial",
-    "No menu de cada jogo: Não abre? Descobrir por quê",
-    "O tutorial virou dicas: balões curtos que apontam para o lugar certo, na hora em que servem",
-    "Para ver as dicas de novo: Configurações > Sobre"
+    "Central: volume, saída de som, microfone, Wi-Fi, Bluetooth, resolução, Hz, HDR, brilho e bateria do controle num painel só",
+    "Funciona igual com controle, teclado e mouse, e entra no lugar dos botões de rede, volume e fone",
+    "Trocou a resolução e a tela ficou ruim? Sem resposta em 12 segundos, ela volta sozinha"
   ],
-  "sha256": "2641cc6bc55e2309dca062cbefb7bba3270e6f8d7862c9dc2f7ee12ab727c669",
-  "arquivo": "versoes/ViniDeck-8.17.zip",
+  "sha256": "7726740cb6c9182d7da7d6334e1a1b858c292d03abcc0e28a1b65140197af1c0",
+  "arquivo": "versoes/ViniDeck-8.18.zip",
   "estaveis": [
     "8.0",
     "8.10",
