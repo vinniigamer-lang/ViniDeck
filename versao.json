@@ -1,6 +1,6 @@
 {
   "versao": "8.20",
-  "estavel": false,
+  "estavel": true,
   "lancadas": [
     "6.2",
     "6.8",
@@ -34,16 +34,15 @@
     "8.19",
     "8.20"
   ],
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "novidades": [
-    "Versão instável: ainda em teste, pode ter falhas",
     "Bem mais leve durante o jogo: uma animação da tela de carregamento continuava rodando escondida atrás dele",
     "Biblioteca grande não engasga mais, e na volta do jogo as capas já aparecem prontas",
     "Suas horas ficam salvas a cada 10 minutos, e o PC dormindo não conta mais como tempo jogado",
     "Pesquisa por siglas: gta, rdr2 e tlou acham o jogo. As palavras podem vir em qualquer ordem",
     "Mais de 20 correções: inglês e espanhol, cópia de segurança, cliques sem querer e aviso de desligar"
   ],
-  "sha256": "04cbc3ae0c31aa3710860f44df2d1564e7f16e1e3ebb6ae7c02d97ea57509b89",
+  "sha256": "3b93b754999d96e64a75858d64197e3af249258b66fefdb9be6c14c3c5e9948e",
   "arquivo": "versoes/ViniDeck-8.20.zip",
   "estaveis": [
     "8.0",
@@ -51,11 +50,12 @@
     "8.11",
     "8.12",
     "8.13",
-    "8.14"
+    "8.14",
+    "8.20"
   ],
   "ultimaEstavel": {
-    "versao": "8.14",
-    "arquivo": "versoes/ViniDeck-8.14.zip",
-    "sha256": "191e5381075f2af33299694f0e069c83faa4a5077865c79e11c5f79d7c57e013"
+    "versao": "8.20",
+    "arquivo": "versoes/ViniDeck-8.20.zip",
+    "sha256": "3b93b754999d96e64a75858d64197e3af249258b66fefdb9be6c14c3c5e9948e"
   }
 }
